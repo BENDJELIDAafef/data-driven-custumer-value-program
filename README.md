@@ -1,11 +1,9 @@
 # data-driven-custumer-value-program
 Beyond Churn: A Data-Driven Customer Value Program From Customer Analytics to Profitable Retention Decisions a telecom customer analytics project combining churn prediction, customer segmentation, value-risk analysis, and data-driven retention strategies to protect revenue and maximize customer lifetime value.
 
-Beyond Churn: A Data-Driven Customer Value Program
 
-From Customer Analytics to Profitable Retention Decisions
 
-Project Overview
+ # Project Overview
 
 Customer churn is a major challenge for telecommunications companies, directly affecting recurring revenue and long-term customer value.
 
@@ -13,7 +11,7 @@ This project develops an end-to-end, data-driven customer retention framework us
 
 The ultimate objective is to transform customer data into actionable strategies that protect revenue and support profitable customer retention.
 
-Business Objectives
+# Business Objectives
 
 Analyze customer behavior and identify the main patterns associated with churn.
 
@@ -27,7 +25,7 @@ Combine customer value and churn risk to prioritize retention efforts.
 
 Translate analytical findings into actionable business recommendations.
 
-Project Methodology
+# Project Methodology
 
 The project follows a structured data science workflow:
 
@@ -97,7 +95,7 @@ Customer retention should therefore consider both churn probability and economic
 
 These findings motivate a value-driven retention strategy in which interventions are prioritized according to potential revenue impact.
 
-Strategic Framework
+# Strategic Framework
 
 The proposed approach combines two dimensions:
 
