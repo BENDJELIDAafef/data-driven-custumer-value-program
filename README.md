@@ -28,101 +28,42 @@ Translate analytical findings into actionable business recommendations.
 # Project Methodology
 
 The project follows a structured data science workflow:
-
-Exploratory Data Analysis (EDA)
-
-Data understanding and quality assessment.
-
-Univariate and multivariate analysis.
-
+Exploratory Data Analysis (EDA),Data understanding and quality assessment.
 Revenue, usage, and customer behavior analysis.
-
 Churn distribution and behavioral patterns.
-
-Data Preparation
-
-Data cleaning and preprocessing.
-
 Feature analysis and preparation.
-
-Preparation of data for machine learning.
-
-Churn Prediction
-
-Development and evaluation of machine learning models.
-
-Identification of customers with a higher probability of churn.
-
-Analysis of predictive results.
-
-Customer Segmentation
-
-Application of K-Means clustering.
-
+Customer Segmentation: K-Means clustering.
 Identification of distinct customer profiles.
-
 Analysis of customer value and behavioral characteristics.
-
 Customer Value & Risk Analysis
-
 Identification of high-value customers.
-
-Construction of customer value-risk segments.
-
+Development and evaluation of machine learning models.
+Translation of analytical insights into business actions.
+Identification of revenue protection opportunities.
 Prioritization of retention opportunities.
 
-Business Strategy & Recommendations
-
-Definition of targeted retention strategies.
-
-Identification of revenue protection opportunities.
-
-Translation of analytical insights into business actions.
-
-Key Business Insights
-
-The analysis highlights several important findings:
+# Key Business Insights
 
 The top 20% of customers account for approximately 42% of total revenue.
-
 Their average monthly revenue is approximately $124, compared with $42 for the remaining customers.
-
-High-value customers still present a substantial churn risk, with a churn rate of approximately 48.5%.
-
-The At-risk VIP segment represents approximately 11.6% of the customer base and has a churn rate of 69.1%.
-
-Customer retention should therefore consider both churn probability and economic value, rather than treating every customer equally.
+High-value customers still present a substantial churn risk. Yet, their churn rate remains high at 48.5%. Customer value alone is not enough to guide retention: the operator must identify which high-value customers are most likely to leave and prioritize interventions accordingly.
 
 These findings motivate a value-driven retention strategy in which interventions are prioritized according to potential revenue impact.
 
 # Strategic Framework
 
 The proposed approach combines two dimensions:
-
 Customer Value: How financially important is the customer?
-
 Churn Risk: How likely is the customer to leave?
-
 This creates four strategic customer groups, each requiring a different retention approach.
 
 The project proposes targeted retention actions for each value-risk quadrant, moving from generic retention campaigns toward more intelligent and economically informed decisions.
 
-Technologies & Tools
+# Technologies & Tools
 
 Python
-
 Pandas & NumPy
-
 Matplotlib & Seaborn
-
 Scikit-learn
-
-Jupyter Notebook
-
-Machine Learning
-
+light GBM, regression
 K-Means Clustering
-
-Exploratory Data Analysis
-
-Customer Analytics & Business Intelligence
